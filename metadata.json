@@ -1,0 +1,6 @@
+{
+  "name": "EventFold",
+  "description": "Local-first event sourcing debugger, deterministic replay engine, anomaly detector, and snapshot comparison workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
